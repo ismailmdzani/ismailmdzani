@@ -1,8 +1,7 @@
 # Hi there, I'm Ismail Md Zani 👋
 
-🎓 Final-year **Mathematics undergraduate** at Universiti Teknologi Malaysia (UTM)  
-📊 Aspiring **Data Analyst** with interests in data analytics, business intelligence and quantitative analysis  
-💡 Skilled in **Power BI, Excel, SQL, Python, DAX and data modelling**  
+🎓 Final-year Mathematics undergraduate at Universiti Teknologi Malaysia  
+💡 Skilled in Power BI, Excel, SQL, Python, DAX and data modelling  
 🔬 Experienced in quantitative research, statistical analysis and polynomial regression  
 🎯 Building practical analytics solutions through dashboards, SQL analysis and data-driven research  
 🗣️ Languages: Malay, English  
