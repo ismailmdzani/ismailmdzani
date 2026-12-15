@@ -5,8 +5,8 @@
 <img align="right" width="160" src="./typing-cat.svg" alt="Orange tabby typing on a laptop">
 🎓 Final-year Mathematics undergraduate at Universiti Teknologi Malaysia<br>
 📊 Skilled in Microsoft Power BI, Excel, SQL and SAP S/4HANA<br>
-🔬 Former Undergraduate Research Assistant at UTM
-📧 Contact me at [ismailmdzani2@gmail.com](mailto:ismailmdzani2@gmail.com)
+🔬 Former Undergraduate Research Assistant at UTM<br>
+📧 Contact me at <a href="mailto:ismailmdzani2@gmail.com">ismailmdzani2@gmail.com</a>
 
 ## Portfolio Projects
 
