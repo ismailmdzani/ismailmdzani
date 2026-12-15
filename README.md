@@ -2,12 +2,9 @@
 
 ## Hi, Mael here! <img src="./cat.gif" width="35" alt="Cute cat">
 
-<img align="right" width="180" src="./analytics.svg" alt="Animated trend chart">
-
 🎓 Final-year Mathematics undergraduate at Universiti Teknologi Malaysia<br>
 📊 Skilled in Microsoft Power BI, Excel, SQL and SAP S/4HANA<br>
-🔬 Former Undergraduate Research Assistant at UTM<br>
-<br clear="right">
+🔬 Former Undergraduate Research Assistant at UTM
 
 ## Portfolio Projects
 
