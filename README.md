@@ -7,7 +7,6 @@
 🎓 Final-year Mathematics undergraduate at Universiti Teknologi Malaysia<br>
 📊 Skilled in Microsoft Power BI, Excel, SQL and SAP S/4HANA<br>
 🔬 Former Undergraduate Research Assistant at UTM<br>
-
 <br clear="right">
 
 ## Portfolio Projects
