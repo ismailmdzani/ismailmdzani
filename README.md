@@ -5,7 +5,7 @@
 <img align="right" width="180" src="./analytics.svg" alt="Animated trend chart">
 
 🎓 Final-year Mathematics undergraduate at Universiti Teknologi Malaysia<br>
-📊 Interested in Data Analytics, Business Intelligence & Quantitative Analysis<br>
+📊 Skilled in Microsoft Power BI, Excel, SQL and SAP S/4HANA<br>
 🔬 Former Undergraduate Research Assistant at UTM<br>
 🗣️ Spoken Languages: Malay, English
 
