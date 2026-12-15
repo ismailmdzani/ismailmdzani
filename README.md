@@ -6,6 +6,7 @@
 🎓 Final-year Mathematics undergraduate at Universiti Teknologi Malaysia<br>
 📊 Skilled in Microsoft Power BI, Excel, SQL and SAP S/4HANA<br>
 🔬 Former Undergraduate Research Assistant at UTM
+📧 Contact me at [ismailmdzani2@gmail.com](mailto:ismailmdzani2@gmail.com)
 
 ## Portfolio Projects
 
@@ -48,6 +49,3 @@
 ## Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ismail%20Md%20Zani-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismail-md-zani-4b169a395/)
-
-
-📧 Contact me at [ismailmdzani2@gmail.com](mailto:ismailmdzani2@gmail.com)
