@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 116" width="220" height="116">
+  <title>Animated trend chart</title>
+  <rect width="220" height="116" rx="14" fill="#10243c"/>
+  <path d="M18 24H202M18 48H202M18 72H202M18 96H202" stroke="#29435d"/>
+  <g fill="#4287cf">
+    <rect x="20" y="73" width="13" height="23" rx="3"/>
+    <rect x="48" y="58" width="13" height="38" rx="3"/>
+    <rect x="76" y="67" width="13" height="29" rx="3"/>
+    <rect x="104" y="45" width="13" height="51" rx="3"/>
+    <rect x="132" y="50" width="13" height="46" rx="3"/>
+    <rect x="160" y="38" width="13" height="58" rx="3"/>
+    <rect x="188" y="22" width="13" height="74" rx="3"/>
+  </g>
+  <path d="M26 62L54 45L82 54L110 32L138 38L166 25L194 14" stroke="#65efce" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="210">
+    <animate attributeName="stroke-dashoffset" values="210;0;0;210" keyTimes="0;0.5;0.85;1" dur="6s" repeatCount="indefinite"/>
+  </path>
+</svg>
