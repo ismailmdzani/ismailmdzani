@@ -1,6 +1,6 @@
 ![Profile views](https://komarev.com/ghpvc/?username=ismailmdzani&color=3275ac&style=flat)
 
-## Hi there, I'm Ismail Md Zani <img src="./cat.gif" width="35" alt="Cute cat">
+## Hi, Mael here! <img src="./cat.gif" width="35" alt="Cute cat">
 
 <img align="right" width="180" src="./analytics.svg" alt="Animated trend chart">
 
