@@ -2,9 +2,13 @@
 
 ## Hi, Mael here! <img src="./cat.gif" width="35" alt="Cute cat">
 
+<img align="right" width="160" src="./typing-cat.svg" alt="Orange tabby typing on a laptop">
+
 🎓 Final-year Mathematics undergraduate at Universiti Teknologi Malaysia<br>
 📊 Skilled in Microsoft Power BI, Excel, SQL and SAP S/4HANA<br>
 🔬 Former Undergraduate Research Assistant at UTM
+
+<br clear="right">
 
 ## Portfolio Projects
 
