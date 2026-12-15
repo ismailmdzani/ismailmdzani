@@ -49,3 +49,5 @@
 ## Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ismail%20Md%20Zani-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismail-md-zani-4b169a395/)
+
+<img src="./portfolio-cats.svg" width="100%" alt="I learn fast 📚 · I work hard 💻 · Hire me, please? 🥺">
